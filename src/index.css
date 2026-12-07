@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4f7f9;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes diceShake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  20% { transform: translate(-3px, 2px) rotate(-8deg); }
+  40% { transform: translate(3px, -2px) rotate(8deg); }
+  60% { transform: translate(-2px, -2px) rotate(-5deg); }
+  80% { transform: translate(2px, 3px) rotate(5deg); }
+}
+
+@keyframes tokenHop {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-6px) scale(1.12); }
+}
+
+.animate-dice-shake {
+  animation: diceShake 0.22s ease-in-out infinite;
+}
+
+.animate-token-hop {
+  animation: tokenHop 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-dice-shake,
+  .animate-token-hop {
+    animation: none !important;
+  }
+}

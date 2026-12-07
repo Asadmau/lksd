@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan IPS Nusantara",
+  "description": "Gim papan edukasi digital interaktif IPS SD Kelas 4 dan 5 tentang keberagaman budaya, kegiatan ekonomi, dan peninggalan sejarah Nusantara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
